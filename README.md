@@ -1,0 +1,1 @@
+Slides for the talk **“Building an Agent-based Model Streamlit App for Policy Design: Challenges and Solutions”**, co-presented at the [AI-FincubeX](https://www.essex.ac.uk/centres-and-institutes/financial-technology-essex/ai-fincubex) [Kick the Tyres Lab Session](https://www.essex.ac.uk/events/2026/06/11/kick-the-tires), University of Essex, 11 June 2026.
